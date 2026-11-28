@@ -1,135 +1,43 @@
-# C# Constructors & Destructors
+# Constructors and Destructors
 
-This project contains C# OOP practice problems focused on **constructors, constructor overloading, object initialization, static members, and destructor/finalizer behavior**.
+This section contains C# exercises focused on constructors, constructor overloading, object initialization, static members, and destructor behavior.
 
 ## Problems
 
-### Problem 01 - Default and Parameterized Constructor
+### 01. Default and Parameterized Constructor
 
-Create a `Product` class with private `name` and `price` fields.
+Create a `Product` class with private `name` and `price` fields, a default constructor that sets them to `"Unknown"` and `0.0`, and a parameterized constructor that accepts both values, then create and display one object using each.
 
-Implement:
-
-* A default constructor that sets `name` to `"Unknown"` and `price` to `0.0`
-* A parameterized constructor that accepts both values
-
-In `Main`, create one object using each constructor and display both objects to verify their initialization.
-
-**Concepts:**
-
-* Default constructor
-* Parameterized constructor
-* Private fields
-* Object initialization
+**Concepts:** Default Constructor, Parameterized Constructor, Private Fields, Object Initialization
 
 ---
 
-### Problem 02 - Initialize an Array Inside a Class Using a Constructor
+### 02. Array Constructor
 
-Create a `NumberArray` class that contains a private integer array.
+Create a `NumberArray` class whose constructor takes a `size`, allocates a private integer array of that size and fills it with the numbers `1` through `size`, plus a `Display()` method, then create an instance with size `10` and display it.
 
-The constructor should:
-
-1. Accept a `size` parameter.
-2. Allocate the array using the given size.
-3. Fill the array with numbers from `1` through `size`.
-
-Add a `Display()` method to print all elements.
-
-In `Main`, create an instance with size `10` and call `Display()`.
-
-**Concepts:**
-
-* Constructor parameters
-* Array initialization
-* Loops
-* Object state
+**Concepts:** Constructor Parameters, Array Initialization, Loops, Object State
 
 ---
 
-### Problem 03 - Count How Many Objects Are Created
+### 03. Constructor Object Counter
 
-Create a `Student` class with a static `objectCount` variable.
+Create a `Student` class with a static `objectCount` that increases in every constructor and a static `GetCount()` method, then create three objects and print `Object Count: 3`.
 
-Increment `objectCount` inside every constructor.
-
-Add a static `GetCount()` method that returns the total number of created objects.
-
-In `Main`, create at least three `Student` objects and print the count.
-
-**Expected result:**
-
-```text
-Object Count: 3
-```
-
-**Concepts:**
-
-* Static fields
-* Static methods
-* Constructors
-* Shared class-level state
+**Concepts:** Static Fields, Static Methods, Constructors, Shared Class-Level State
 
 ---
 
-### Problem 04 - Demonstrate Constructor Overloading
+### 04. Constructor Overloading
 
-Create an `Employee` class with:
+Create an `Employee` class with `id`, `name` and `salary`, and three constructors (parameterless with default values, `id` only, and all three values), then create one object with each and display their details.
 
-* `id`
-* `name`
-* `salary`
-
-Overload its constructor three ways:
-
-1. Parameterless constructor - sets default values.
-2. One-parameter constructor - accepts only `id`.
-3. Three-parameter constructor - accepts `id`, `name`, and `salary`.
-
-In `Main`, create one object using each constructor and display their details.
-
-**Concepts:**
-
-* Constructor overloading
-* Default values
-* Parameterized constructors
-* Multiple object initialization
+**Concepts:** Constructor Overloading, Default Values, Parameterized Constructors
 
 ---
 
-### Problem 05 - Show the Order of Constructor and Destructor Calls
+### 05. Constructor and Destructor Order
 
-Create a base `Parent` class and a derived `Child` class.
+Create a `Parent` class and a derived `Child` class that print a message in their constructors and destructors, then create a `Child` object, call `GC.Collect()` and observe that constructors run from base to derived (`Parent`, then `Child`) and destructors from derived to base.
 
-Add constructors and destructors to both classes that print identifying messages.
-
-In `Main`, instantiate a `Child` object and invoke:
-
-```csharp
-GC.Collect();
-```
-
-Observe the order in which constructors and destructors/finalizers execute.
-
-### Constructor Order
-
-```text
-Parent Constructor
-Child Constructor
-```
-
-The base class constructor executes before the derived class constructor.
-
-### Destructor/Finalizer Order
-
-The exercise is intended to demonstrate that finalization proceeds from the derived type toward the base type.
-
-**Concepts:**
-
-* Inheritance
-* Constructor execution order
-* Destructor/finalizer
-* Garbage Collection
-* `GC.Collect()`
-
-
+**Concepts:** Inheritance, Constructor Execution Order, Destructor, Garbage Collection, `GC.Collect()`
