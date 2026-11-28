@@ -1,4 +1,4 @@
-# 03 – Properties
+# C# Properties
 
 1. **Student (auto properties):** Create a `Student` class with auto properties `Name`, `RollNo` and `Marks`. Create an object, set the values and display them.
 
