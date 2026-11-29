@@ -41,3 +41,4 @@ Create an `Employee` class with `id`, `name` and `salary`, and three constructor
 Create a `Parent` class and a derived `Child` class that print a message in their constructors and destructors, then create a `Child` object, call `GC.Collect()` and observe that constructors run from base to derived (`Parent`, then `Child`) and destructors from derived to base.
 
 **Concepts:** Inheritance, Constructor Execution Order, Destructor, Garbage Collection, `GC.Collect()`
+
